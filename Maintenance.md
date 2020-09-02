@@ -1,5 +1,3 @@
-# Maintenance
-
 ## Versioning
 
 Use [bumpversion](https://pypi.python.org/pypi/bumpversion) to conveniently change project version:
